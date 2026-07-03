@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573583873798",
+    "project_id": "alu-internship-hub-6eea0",
+    "storage_bucket": "alu-internship-hub-6eea0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573583873798:android:b2cea3b29be68f87aa7087",
+        "android_client_info": {
+          "package_name": "rw.ac.alu.internship_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnZmTzFDurWZB4N_7tX3LmuiE8pn18KU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
